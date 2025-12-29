@@ -1,0 +1,1 @@
+export const PRODUCT_NAME = "ג׳קט עליה למגרש לבן 25/26";
